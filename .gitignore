@@ -1,6 +1,13 @@
-**/node_modules/
-**/.pio/
-**/.expo/
-**/dist/
-**/.env.local
-esp32-platformio/include/secrets.h
+# Credenciais
+secrets.h
+.env
+.env.local
+.env.*.local
+
+# Dependências
+node_modules/
+.pio/
+.expo/
+dist/]
+
+
